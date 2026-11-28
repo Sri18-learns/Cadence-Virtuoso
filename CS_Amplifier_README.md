@@ -1,6 +1,3 @@
-# Cadence-Virtuoso : CS Amplifier
-Analog VLSI Design
-#1. Common-Source (CS) Amplifier:
 # Common-Source Amplifier: Cadence Virtuoso Simulation
 
 Schematic and simulation results for an NMOS **common-source amplifier** with a resistive load, designed and simulated in **Cadence Virtuoso (ADE L)** using the **Spectre** simulator on a 180 nm process. The work covers three analyses:
